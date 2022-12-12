@@ -1,0 +1,1 @@
+[UI 설계서 링크](https://docs.google.com/presentation/d/1J_C8jTBb7wKcI53o6X9CTfYTvf7wjKyXXFYbxh8G9II/edit?usp=sharing)
